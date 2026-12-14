@@ -1,0 +1,41 @@
+Where are you starting?
+Need for organization of goals and various interests.
+
+What do you want to create, and for whom?
+An app or template for daily use. Working towards organization and gradual mentality shift.
+
+What will you see if it works?
+A tool that will help streamline change mentality and attention.
+
+Who belongs on your team? Give each person a job.
+Myself and AI
+
+What will you delegate to AI?
+Translation of idea using creativity transcribed through text.
+
+What tools will you use? What decision stays yours?
+Ai LLM and physical notebook of phone for application
+
+Media · What needs to be made?
+None
+
+Marketing · How will the right people find it?
+The tool must first help the creator make the changes they set out to accomplish. It can them be shown in groups that share the need for change.
+
+Utilities · What repeated work could a tool handle?
+Updating calendar date and providing a new fresh template to be filled.
+
+Maintenance · How will you know when to update it?
+When shift in attention happens and update to template or app must be made to facilitate that change
+
+Where will you keep the files? What will you document?
+/01- Images. 02- Project, 03- Web links
+
+What will you try first, with whom and by when?
+Create a template that can be followed on physical notebooks or other physical mediums. Then develop application that can be used in place of physical paper.
+
+What did the tool or partner suggest?
+ChatGPT provided a template for immediate use and options to change the layout or add different features. Provided the option to continue project or keep it as it is.
+
+What did you reject or change? How will you check the revision?
+In further revisions I will attempt to make it a mobile application and change the layout.
