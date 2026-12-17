@@ -30,5 +30,5 @@ Week 10-11 - [CIT140-Portfolio/Week10-11/Artifact/Esparza\_Hernan\_CIT140\_Desig
 
 
 
-First Trial Plan - [CIT140-Portfolio/First\_Trial\_Plan/Artifact/Esparza\_Hernan\_CIT140\_First\_Trial\_Plan](https://github.com/Nnaahhnn/CIT140-Portfolio/blob/main/First%2520Trial%2520Plan/Artifact/)
+First Trial Plan - [CIT140-Portfolio/First\_Trial\_Plan/Artifact/Esparza\_Hernan\_CIT140\_First\_Trial\_Plan](https://github.com/Nnaahhnn/CIT140-Portfolio/blob/main/First_Trial_Plan/Artifact/Esparza_Hernan_CIT140_First_Trial_Plan.pdf)
 
